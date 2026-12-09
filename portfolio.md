@@ -7,11 +7,4 @@ Intro to HTML
 #Portfolio Starting Html
 Beginning of Semester Long Project
 made logo made in canvas
-
-
-
-
-How To Create a Dropdown Menu With CSS and JavaScript. (n.d.). Www.W3schools.Com. Retrieved October 8, 2026, from https://www.w3schools.com/howto/howto_js_dropdown.asp
-This source was used in creation of the rulesets beginning on lines 77, 82, and 88.
-
-/* lines 8 and 28 were genreated by copilot using command "Using java script in tandem with the CSS file, build a function that allows a light and dark mode toggle that doesn't interfere with the current color palette and leave all features of the css file working"*/ (html file)
+in the css file I had a random refresh on my page the copilot chat reset so the commands of "resize project articles box so that it fits images to the percent given" and "move all text except the title to the right of the images" might not be exactly what I asked the ai 
