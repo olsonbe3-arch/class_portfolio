@@ -4,11 +4,10 @@
 /*i know fonts is open source but i wanted to put something more than just a link just in case it is on the line of plagarism for MSU standards.*/
 
 :root{
-    --primarybg: #BE8995;
+    --primarybg: #AFECE7;
     --primarytext: #2A2D34;
-    --projectarticles: #FFF4E4;
-    --secondarybg: #FAD4C0; 
-    --highlight: #80C2AF;
+    --projectarticles: #F7A072;
+    --secondarybg: #246EB9; 
     --standardgap: 40px;
 }
 
@@ -22,7 +21,6 @@ body {
     font-family: "Montserrat";
     background:var(--primarybg);
     color: var(--primarytext);
-    text-shadow: .75px .75px var(--highlight);
     border-bottom: 10px solid var(--secondarybg);
 }
 main{

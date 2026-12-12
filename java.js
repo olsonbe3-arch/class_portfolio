@@ -10,7 +10,7 @@ function updateThemeToggle() {
 	const isDark = document.body.dataset.theme === "dark";
 	themeToggle.textContent = isDark ? "Light mode" : "Dark mode";
 	themeToggle.setAttribute("aria-pressed", String(isDark));
-	logoImage.src = isDark ? "image/dark_mode.png" : "image/Logo.updated.png";
+	logoImage.src = isDark ? "image/dark_mode.png" : "image/final_logo.png";
 }
 /* line 13 generate by copilot using command "change to dark_mode.png in the logo area during dark mode. also move the light and dark mode toggle to the top right"*/
 themeToggle.addEventListener("click", () => {
