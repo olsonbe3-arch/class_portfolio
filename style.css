@@ -319,7 +319,7 @@ body[data-theme="dark"] a {
 #Projects .projectlist img,
 #Projects .projectlist video {
     display: block;
-    width: 100%;
+    width: 600px;
     max-width: 600px;
     height: auto;
     padding: 10px;
