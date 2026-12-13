@@ -147,6 +147,7 @@ main{
     top: 1rem;
     right: 1rem;
     z-index: 1000;
+    min-width: 7rem;
     color: var(--primarytext);
     background: var(--projectarticles);
     border: 2px solid var(--secondarybg);
